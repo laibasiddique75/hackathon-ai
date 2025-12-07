@@ -1,0 +1,50 @@
+SP.Plan – AI/Spec-Driven Book Creation (Docusaurus)
+1. Architecture Sketch
+Purpose: Visualize the flow of book creation from research to publication.
+Components:
+Input: AI-generated drafts, scholarly sources, code/diagrams.
+Processing:
+Research → extract key points, verify claims.
+Writing → generate structured chapters with headings.
+Editing → enforce APA citations, clarity, reproducibility.
+Output: Structured book chapters ready for Docusaurus.
+Diagram (conceptual sketch):[Research Sources] --> [AI Draft Generation] --> [Chapter Structuring] --> [Editing & Citation] --> [Docusaurus Book]
+2. Section Structure
+Phases:Abstract / Introduction – context, goals, relevance.
+Core Technical Sections – module-specific content (e.g., ROS 2, URDF, AI integration).
+Application / Case Studies – practical examples, code snippets.
+Challenges & Limitations – critical analysis.
+Future Directions – trends and roadmap.
+Summary / Takeaways – bullet points, key insights.
+References – APA style, minimum 50% peer-reviewed.
+3. Research Approach
+Methodology: Research-concurrent (while writing).
+Gather sources → Verify claims → Insert into draft → Refine.
+Source Standards:Peer-reviewed journals, IEEE, Springer, ACM, Elsevier.
+Official documentation (e.g., ROS 2, Docusaurus).
+Integration: Inline APA citations during writing to avoid retroactive referencing.
+4. Quality Validation
+Acceptance Criteria:All claims traceable to sources.
+Zero plagiarism.
+Writing clarity (Flesch-Kincaid Grade 10–12).
+Reproducibility of technical content (code, diagrams).
+Validation Checks:Cross-check citations automatically (tools or scripts).
+Run code examples in test environment.
+Review diagrams for completeness.
+5. Decisions Needing Documentation
+Key Choices:Chapter structure (linear vs modular).
+Source selection (peer-reviewed priority vs documentation).
+Citation style enforcement (APA 7th edition).
+Technical examples inclusion (Python code, URDF diagrams).
+Tradeoffs:Depth vs word count (max 7,000 words per chapter).
+Text clarity vs technical rigor.
+Automation vs manual formatting for Docusaurus.
+6. Testing Strategy
+Validation Checks:Verify all claims have sources.
+Run plagiarism detection.
+Confirm code snippets execute correctly.
+Check formatting consistency (headings, bullet points, diagrams).
+Phased Testing:Research Phase: Validate source relevance.
+Draft Phase: Verify factual and technical accuracy.
+Synthesis Phase: Check structural consistency and APA compliance.
+Final Output: Test PDF/website rendering via Docusaurus.
